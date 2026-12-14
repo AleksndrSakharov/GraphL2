@@ -1,0 +1,6 @@
+/.work/
+/.venv/
+/graphs/
+/results/
+__pycache__/
+*.out
